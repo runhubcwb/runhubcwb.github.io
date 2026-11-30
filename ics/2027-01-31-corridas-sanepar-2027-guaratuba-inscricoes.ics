@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-31-corridas-sanepar-2027-guaratuba-inscricoes@runhubcwb.github.
+ io
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Último dia de inscrições · Corridas Sanepar 2027 · Guaratuba
+DESCRIPTION:Último dia para se inscrever em Corridas Sanepar 2027 · Guara
+ tuba (31/01\, Guaratuba).\n\nInscrições: Ticket Sports\nhttps://www.tick
+ etsports.com.br/e/e-89103\n\nConfirme o prazo no site oficial do organizad
+ or.\nRun Hub CWB · runhubcwb.github.io
+URL:https://www.ticketsports.com.br/e/e-89103
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último dia de inscrições · Corridas Sanepar 2027 · Guaratu
+ ba
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

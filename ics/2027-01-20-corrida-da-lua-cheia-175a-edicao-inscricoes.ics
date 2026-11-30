@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-20-corrida-da-lua-cheia-175a-edicao-inscricoes@runhubcwb.github
+ .io
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Último dia de inscrições · Corrida da Lua Cheia (175ª edição
+ )
+DESCRIPTION:Último dia para se inscrever em Corrida da Lua Cheia (175ª ed
+ ição) (20/01\, Colombo).\n\nInscrições: Assessocor\nhttps://app.assess
+ ocor.online/evento/circuito-da-lua-cheia/953\n\nConfirme o prazo no site o
+ ficial do organizador.\nRun Hub CWB · runhubcwb.github.io
+URL:https://app.assessocor.online/evento/circuito-da-lua-cheia/953
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último dia de inscrições · Corrida da Lua Cheia (175ª edi
+ ção)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
