@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-3a-corrida-noturna-unimed-paranagua@runhubcwb.github.io
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:3ª Corrida Noturna Unimed Paranaguá
+DESCRIPTION:3ª Corrida Noturna Unimed Paranaguá\nParanaguá · 10K · 5K\
+ nHorário de largada a confirmar.\n\nInscrições: Ticket Sports\nhttps://
+ www.ticketsports.com.br/e/e-88823\n\nConfirme data\, horário e local no s
+ ite oficial do organizador.\nRun Hub CWB · runhubcwb.github.io
+LOCATION:Isulpar (R. João Eugênio\, 534\, Costeira)\, Paranaguá - PR
+URL:https://www.ticketsports.com.br/e/e-88823
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3ª Corrida Noturna Unimed Paranaguá
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

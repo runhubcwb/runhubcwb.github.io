@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-20-3a-corrida-noturna-unimed-paranagua-inscricoes@runhubcwb.git
+ hub.io
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Último dia de inscrições · 3ª Corrida Noturna Unimed Paranagu
+ á
+DESCRIPTION:Último dia para se inscrever em 3ª Corrida Noturna Unimed Par
+ anaguá (20/02\, Paranaguá).\n\nInscrições: Ticket Sports\nhttps://www.
+ ticketsports.com.br/e/e-88823\n\nConfirme o prazo no site oficial do organ
+ izador.\nRun Hub CWB · runhubcwb.github.io
+URL:https://www.ticketsports.com.br/e/e-88823
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último dia de inscrições · 3ª Corrida Noturna Unimed Paran
+ aguá
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-corridas-sanepar-2027-matinhos-inscricoes@runhubcwb.github.i
+ o
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Último dia de inscrições · Corridas Sanepar 2027 · Matinhos
+DESCRIPTION:Último dia para se inscrever em Corridas Sanepar 2027 · Matin
+ hos (07/02\, Matinhos).\n\nInscrições: Ticket Sports\nhttps://www.ticket
+ sports.com.br/e/e-89110\n\nConfirme o prazo no site oficial do organizador
+ .\nRun Hub CWB · runhubcwb.github.io
+URL:https://www.ticketsports.com.br/e/e-89110
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último dia de inscrições · Corridas Sanepar 2027 · Matinho
+ s
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

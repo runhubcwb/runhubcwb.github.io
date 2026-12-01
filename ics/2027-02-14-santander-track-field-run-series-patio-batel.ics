@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-14-santander-track-field-run-series-patio-batel@runhubcwb.githu
+ b.io
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Santander Track&Field Run Series · Pátio Batel
+DESCRIPTION:Santander Track&Field Run Series · Pátio Batel\nCuritiba · 1
+ 0K · 5K\nHorário de largada a confirmar.\n\nInscrições: TF Sports\nhtt
+ ps://link-prod.tfsports.com.br/events/patio-batel-2027\n\nConfirme data\, 
+ horário e local no site oficial do organizador.\nRun Hub CWB · runhubcwb
+ .github.io
+LOCATION:Shopping Pátio Batel (Av. do Batel\, 1868)\, Curitiba - PR
+URL:https://link-prod.tfsports.com.br/events/patio-batel-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Santander Track&Field Run Series · Pátio Batel
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

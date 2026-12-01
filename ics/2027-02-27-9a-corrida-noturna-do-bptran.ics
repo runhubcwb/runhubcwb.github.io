@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-9a-corrida-noturna-do-bptran@runhubcwb.github.io
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:9ª Corrida Noturna do BPTran
+DESCRIPTION:9ª Corrida Noturna do BPTran\nCuritiba · 5K\nHorário de larg
+ ada a confirmar.\n\nInscrições: Assessocor\nhttps://app.assessocor.onlin
+ e/evento/corrida-noturna-do-bptran/950\n\nConfirme data\, horário e local
+  no site oficial do organizador.\nRun Hub CWB · runhubcwb.github.io
+LOCATION:Sede do BPTran (R. Hayton da Silva Pereira\, 519\, Capão da Imbui
+ a)\, Curitiba - PR
+URL:https://app.assessocor.online/evento/corrida-noturna-do-bptran/950
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:9ª Corrida Noturna do BPTran
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

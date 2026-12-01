@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-07-corridas-sanepar-2027-matinhos@runhubcwb.github.io
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Corridas Sanepar 2027 · Matinhos
+DESCRIPTION:Corridas Sanepar 2027 · Matinhos\nMatinhos · 10K · 5K\nHorá
+ rio de largada a confirmar.\n\nInscrições: Ticket Sports\nhttps://www.ti
+ cketsports.com.br/e/e-89110\n\nConfirme data\, horário e local no site of
+ icial do organizador.\nRun Hub CWB · runhubcwb.github.io
+LOCATION:Praça da Praia Mansa de Caiobá (R. Assis Chateaubriand\, 280)\, 
+ Matinhos - PR
+URL:https://www.ticketsports.com.br/e/e-89110
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corridas Sanepar 2027 · Matinhos
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
