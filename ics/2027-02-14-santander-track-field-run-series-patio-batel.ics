@@ -6,7 +6,7 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-14-santander-track-field-run-series-patio-batel@runhubcwb.githu
  b.io
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Santander Track&Field Run Series · Pátio Batel
