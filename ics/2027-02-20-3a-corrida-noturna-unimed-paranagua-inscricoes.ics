@@ -6,7 +6,7 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2027-02-20-3a-corrida-noturna-unimed-paranagua-inscricoes@runhubcwb.git
  hub.io
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261206T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Último dia de inscrições · 3ª Corrida Noturna Unimed Paranagu
