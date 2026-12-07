@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-13-corrida-de-rua-e-caminhada-de-araucaria-inscricoes@runhubcwb
  .github.io
-DTSTAMP:20261206T120000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
 SUMMARY:Último dia de inscrições · Corrida de Rua e Caminhada de Arauc
  ária
 DESCRIPTION:Último dia para se inscrever em Corrida de Rua e Caminhada de 

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-13-itaperun@runhubcwb.github.io
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Itaperun
+DESCRIPTION:Itaperun\nItaperuçu · 10K · 5K\nHorário de largada a confir
+ mar.\n\nInscrições: chiprun.com.br (calendário)\nhttps://chiprun.com.br
+ /wp-content/uploads/2026/12/Regulamento_Itaperun_2026_Final.pdf\n\nConfirm
+ e data\, horário e local no site oficial do organizador.\nRun Hub CWB · 
+ runhubcwb.github.io
+LOCATION:Em frente à Prefeitura de Itaperuçu (Av. Crispim Furquim de Siqu
+ eira\, 1800\, Butieirinho)\, Itaperuçu - PR
+URL:https://chiprun.com.br/wp-content/uploads/2026/12/Regulamento_Itaperun_
+ 2026_Final.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Itaperun
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
