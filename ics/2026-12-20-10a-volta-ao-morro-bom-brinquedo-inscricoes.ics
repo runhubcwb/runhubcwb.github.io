@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-12-20-10a-volta-ao-morro-bom-brinquedo-inscricoes@runhubcwb.github
  .io
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:Último dia de inscrições · 10ª Volta ao Morro Bom Brinquedo
 DESCRIPTION:Último dia para se inscrever em 10ª Volta ao Morro Bom Brinqu
  edo (20/12\, Antonina).\n\nInscrições: Assessocor\nhttps://app.assessoco
