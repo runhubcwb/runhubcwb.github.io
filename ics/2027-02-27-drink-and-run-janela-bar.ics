@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-drink-and-run-janela-bar@runhubcwb.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Drink and Run | Janela Bar
+DESCRIPTION:Drink and Run | Janela Bar\nParanaguá · 3K\nHorário de larga
+ da a confirmar.\n\nInscrições: Ticket Sports\nhttps://www.ticketsports.c
+ om.br/e/DRINK+AND+RUN+%7C+JANELA+BAR-89410\n\nConfirme data\, horário e l
+ ocal no site oficial do organizador.\nRun Hub CWB · runhubcwb.github.io
+LOCATION:Janela Bar (Av. Cel. José Lobo\, 90)\, Paranaguá - PR
+URL:https://www.ticketsports.com.br/e/DRINK+AND+RUN+%7C+JANELA+BAR-89410
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Drink and Run | Janela Bar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

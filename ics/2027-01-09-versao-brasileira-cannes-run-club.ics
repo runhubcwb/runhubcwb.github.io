@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-09-versao-brasileira-cannes-run-club@runhubcwb.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Versão Brasileira · Cannes Run Club
+DESCRIPTION:Versão Brasileira · Cannes Run Club\nCuritiba · 5 (caminhada
+  2\,5)K\nHorário de largada a confirmar.\n\nInscrições: Sympla\nhttps:/
+ /www.sympla.com.br/evento/versao-brasileira-cannes-run-club/3682912\n\nCon
+ firme data\, horário e local no site oficial do organizador.\nRun Hub CWB
+  · runhubcwb.github.io
+LOCATION:Parque Náutico (Av. Marechal Floriano Peixoto\, s/n)\, Curitiba -
+  PR
+URL:https://www.sympla.com.br/evento/versao-brasileira-cannes-run-club/3682
+ 912
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Versão Brasileira · Cannes Run Club
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

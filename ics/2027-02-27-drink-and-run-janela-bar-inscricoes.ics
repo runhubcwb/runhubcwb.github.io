@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Run Hub CWB//Agenda de corridas//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-27-drink-and-run-janela-bar-inscricoes@runhubcwb.github.io
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Último dia de inscrições · Drink and Run | Janela Bar
+DESCRIPTION:Último dia para se inscrever em Drink and Run | Janela Bar (27
+ /02\, Paranaguá).\n\nInscrições: Ticket Sports\nhttps://www.ticketsport
+ s.com.br/e/DRINK+AND+RUN+%7C+JANELA+BAR-89410\n\nConfirme o prazo no site 
+ oficial do organizador.\nRun Hub CWB · runhubcwb.github.io
+URL:https://www.ticketsports.com.br/e/DRINK+AND+RUN+%7C+JANELA+BAR-89410
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último dia de inscrições · Drink and Run | Janela Bar
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
